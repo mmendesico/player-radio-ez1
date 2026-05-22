@@ -13,7 +13,7 @@ Faça bom uso. Só peço que não remova os créditos do código:
 ### Desktop
 
 <p align="center">
-  <img src="./docs/ez1-player-desktop.png" alt="Preview desktop do EZ1 FM Player" width="100%" />
+  <img src="./docs/ez1-player-desktop.png" alt="Preview desktop do EZ1 FM Player" width="900" />
 </p>
 
 ### Mobile
@@ -78,7 +78,7 @@ O build final fica na pasta `dist/`.
 - Build command: `npm run build`
 - Publish directory: `dist`
 
-### Hostinger / VPS
+### VPS / Hospedagem estática
 
 1. Execute `npm run build`.
 2. Envie o conteúdo da pasta `dist/` para o diretório público da hospedagem.
