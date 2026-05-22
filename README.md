@@ -12,11 +12,15 @@ Faça bom uso. Só peço que não remova os créditos do código:
 
 ### Desktop
 
-![Preview desktop do EZ1 FM Player](docs/ez1-player-desktop.png)
+<p align="center">
+  <img src="./docs/ez1-player-desktop.png" alt="Preview desktop do EZ1 FM Player" width="100%" />
+</p>
 
 ### Mobile
 
-![Preview mobile do EZ1 FM Player](docs/ez1-player-mobile.png)
+<p align="center">
+  <img src="./docs/ez1-player-mobile.png" alt="Preview mobile do EZ1 FM Player" width="397" />
+</p>
 
 ## Recursos
 
