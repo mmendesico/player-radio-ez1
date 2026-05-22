@@ -46,11 +46,11 @@ Faça bom uso. Só peço que não remova os créditos do código:
 
 ## Streaming e metadata
 
-Por padrão, o player usa os endpoints da EZ1 FM:
+Por padrão, o player vem com endpoints fictícios de exemplo:
 
 ```bash
-VITE_RADIO_STREAM_URL=https://azura.ez1fm.com/listen/pop/radio.mp3
-VITE_RADIO_NOW_PLAYING_URL=https://azura.ez1fm.com/api/nowplaying/pop
+VITE_RADIO_STREAM_URL=https://example.com/listen/radio.mp3
+VITE_RADIO_NOW_PLAYING_URL=https://example.com/api/nowplaying
 ```
 
 Para usar em outra rádio, copie o arquivo `.env.example` para `.env` e troque as URLs pelo stream e pela API de metadata da sua rádio.

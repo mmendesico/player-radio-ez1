@@ -1,7 +1,7 @@
 export const RADIO_CONFIG = {
   stationFallbackName: 'Estação Pop',
-  streamUrl: import.meta.env.VITE_RADIO_STREAM_URL || 'https://azura.ez1fm.com/listen/pop/radio.mp3',
-  nowPlayingUrl: import.meta.env.VITE_RADIO_NOW_PLAYING_URL || 'https://azura.ez1fm.com/api/nowplaying/pop',
+  streamUrl: import.meta.env.VITE_RADIO_STREAM_URL || 'https://example.com/listen/radio.mp3',
+  nowPlayingUrl: import.meta.env.VITE_RADIO_NOW_PLAYING_URL || 'https://example.com/api/nowplaying',
   metadataRefreshMs: 10000,
   metadataRetryMs: 5000,
   streamReconnectMs: 3000,
